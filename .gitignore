@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets (download separately; see data/README.md)
+data/*.csv
+data/*.zip
+data/*.parquet
+
+# Generated model artifacts
+*.joblib
+*.pkl
+models/*
+
+# Generated outputs
+outputs/*
+!outputs/README.md
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
